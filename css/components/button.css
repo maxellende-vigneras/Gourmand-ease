@@ -1,0 +1,15 @@
+.btn-gourmand {
+  background-color: #E74C3C;
+  padding: 16px 36px;
+  border-radius: 50px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s;
+}
+
+.btn-gourmand:hover {
+  background-color: #2271DA;
+  color: white;
+}

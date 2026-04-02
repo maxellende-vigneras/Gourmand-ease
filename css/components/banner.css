@@ -1,0 +1,20 @@
+.banner {
+  background-image: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('../../images/team.JPG');
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+.banner p {
+  font-size: 25px;
+  font-weight: lighter;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
